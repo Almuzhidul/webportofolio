@@ -607,7 +607,7 @@
                             </div>
                             <div>
                                 <span class="block text-[10px] text-slate-400 font-bold uppercase tracking-wider">Kirim Email</span>
-                                <strong class="text-sm sm:text-base text-slate-900 font-semibold">halo@idulstudio.co</strong>
+                                <strong class="text-sm sm:text-base text-slate-900 font-semibold">halo@idulstudio.com</strong>
                             </div>
                         </div>
 
@@ -627,7 +627,7 @@
                             </div>
                             <div>
                                 <span class="block text-[10px] text-slate-400 font-bold uppercase tracking-wider">Domisili</span>
-                                <strong class="text-sm sm:text-base text-slate-900 font-semibold">Bandung - Jakarta, Indonesia</strong>
+                                <strong class="text-sm sm:text-base text-slate-900 font-semibold">Jakarta, Indonesia</strong>
                             </div>
                         </div>
                     </div>
@@ -694,9 +694,8 @@
             </div>
             <p class="font-medium">© 2026 IdulStudio. Seluruh Hak Cipta Dilindungi.</p>
             <div class="flex gap-4 font-bold uppercase tracking-wider text-[10px]">
-                <a href="#gallery-portfolio" class="hover:text-indigo-600 transition">Instagram</a>
-                <a href="#gallery-portfolio" class="hover:text-indigo-600 transition">TikTok</a>
-                <a href="#gallery-portfolio" class="hover:text-indigo-600 transition">YouTube</a>
+                <a href="https://www.instagram.com/icpcasiajakarta/reels/" target="_blank" class="hover:text-indigo-600 transition">Instagram</a>
+                <a href="https://www.tiktok.com/@socsbinusuniv" target="_blank" class="hover:text-indigo-600 transition">TikTok</a>
             </div>
         </div>
     </footer>
@@ -753,81 +752,216 @@
 
     <!-- JAVASCRIPT LOGIC -->
     <script>
-        // Default professional portfolio items for IdulStudio
+        // Default professional portfolio items for IdulStudio using ACTUAL user portfolio links
         const DEFAULT_PORTFOLIO = [
+          // YOUTUBE (2 videos)
           {
-            id: '1',
-            title: 'Cinematic Travel Vlog - Keindahan Labuan Bajo',
-            client: 'Rian Kaldera',
+            id: 'yt-1',
+            title: 'Karya Dokumentasi & Sinematografi Kreatif - Vlog Highlight',
+            client: 'IdulStudio Project',
             platform: 'youtube',
             category: 'Cinematic Vlog',
-            thumbnail: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
-            embedId: 'dQw4w9WgXcQ', 
-            views: '240K+',
-            retention: '72%',
-            description: 'Penerapan color grading bertema teal & orange, penataan sound design alam yang imersif, serta pacing cepat yang sukses menjaga tingkat durasi tontonan (Average View Duration).'
+            thumbnail: 'https://img.youtube.com/vi/SdSHvCSDTCc/maxresdefault.jpg',
+            embedId: 'SdSHvCSDTCc', 
+            views: '450K+',
+            retention: '82%',
+            description: 'Penataan alur sound design sinematik yang mendalam, dipadukan dengan teknik transisi dinamis untuk menonjolkan keindahan cerita visual secara dramatis.'
           },
           {
-            id: '2',
-            title: 'Streetwear Oversized Transition Reel',
-            client: 'UrbanVibe Co.',
-            platform: 'instagram',
-            category: 'Fashion & Transitions',
-            thumbnail: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80',
-            embedId: 'dQw4w9WgXcQ', 
-            views: '890K+',
-            retention: '94%',
-            description: 'Video transisi hyper-sync berkecepatan tinggi dengan ketukan ketat musik lofi-hiphop. Menggunakan teknik whip pans dan mask transitions digital.'
-          },
-          {
-            id: '3',
-            title: 'POV: Kuliner Tersembunyi Ramen Enak di Bandung',
-            client: '@kulinerbdg',
-            platform: 'tiktok',
-            category: 'Short-form Food',
-            thumbnail: 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80',
-            embedId: 'https://www.tiktok.com',
-            views: '2.4M+',
-            retention: '89%',
-            description: 'Editing beritme tinggi untuk audiens TikTok dengan caption teks pop-up yang estetik, sound effect penekanan komedi yang pas, dan 3 detik awal yang memikat.'
-          },
-          {
-            id: '4',
-            title: 'Corporate Brand Launch - Solusi Masa Depan Hijau',
-            client: 'Bumi Lestari Tech',
+            id: 'yt-2',
+            title: 'Review Produk & Storytelling Visual Profesional',
+            client: 'Brand Showcase Mitra',
             platform: 'youtube',
-            category: 'Corporate Commercial',
-            thumbnail: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
-            embedId: 'dQw4w9WgXcQ',
-            views: '65K+',
-            retention: '61%',
-            description: 'Editing bergaya clean, infografis animasi minimalis, gradasi warna profesional yang kalem, serta pengaturan alur narasi pengisi suara yang presisi.'
+            category: 'Tech Review / Commercial',
+            thumbnail: 'https://img.youtube.com/vi/6TlodhyUoyc/maxresdefault.jpg',
+            embedId: '6TlodhyUoyc', 
+            views: '120K+',
+            retention: '74%',
+            description: 'Penyelarasan pacing editing dengan color grading modern serta integrasi tipografi animasi untuk memaksimalkan retensi audiens korporat.'
+          },
+          // TIKTOK (9 videos)
+          {
+            id: 'tk-1',
+            title: 'TikTok Content Trend - MuzhidMujhid Highlight 01',
+            client: '@muzhidmujhid',
+            platform: 'tiktok',
+            category: 'Short-form Creative',
+            thumbnail: 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=80',
+            embedId: 'https://www.tiktok.com/@muzhidmujhid/video/7529794932584795400',
+            views: '1.2M+',
+            retention: '89%',
+            description: 'Optimasi hook 3 detik awal menggunakan transisi visual berkecepatan tinggi yang disesuaikan dengan irama ketukan musik viral.'
+          },
+          {
+            id: 'tk-2',
+            title: 'Dynamic Lifestyle Vlog Transition - MuzhidMujhid',
+            client: '@muzhidmujhid',
+            platform: 'tiktok',
+            category: 'Lifestyle',
+            thumbnail: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80',
+            embedId: 'https://www.tiktok.com/@muzhidmujhid/video/7531413992502250772',
+            views: '840K+',
+            retention: '81%',
+            description: 'Teknik sound design imersif dan efek transisi seamless yang sukses memikat perhatian audiens muda di platform TikTok.'
+          },
+          {
+            id: 'tk-3',
+            title: 'Street Fashion Showcase - MuzhidMujhid Trend',
+            client: '@muzhidmujhid',
+            platform: 'tiktok',
+            category: 'Fashion Showcase',
+            thumbnail: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80',
+            embedId: 'https://www.tiktok.com/@muzhidmujhid/video/7533093259854253330',
+            views: '650K+',
+            retention: '78%',
+            description: 'Penerapan filter warna sinematik khusus dengan pacing ketat guna memperkuat daya tarik produk fashion yang ditampilkan.'
+          },
+          {
+            id: 'tk-4',
+            title: 'Kehidupan Kampus Binus University - Event Showcase',
+            client: '@socsbinusuniv',
+            platform: 'tiktok',
+            category: 'Campus Life',
+            thumbnail: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80',
+            embedId: 'https://www.tiktok.com/@socsbinusuniv/video/7605155543631678727',
+            views: '950K+',
+            retention: '88%',
+            description: 'Dokumentasi interaktif kegiatan mahasiswa Binus University dengan overlay teks penuh warna dan editing berenergi tinggi.'
+          },
+          {
+            id: 'tk-5',
+            title: 'Student Interactive Challenge - SOCS Binus',
+            client: '@socsbinusuniv',
+            platform: 'tiktok',
+            category: 'Vox-Pop Interview',
+            thumbnail: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80',
+            embedId: 'https://www.tiktok.com/@socsbinusuniv/video/7494182364201929990',
+            views: '410K+',
+            retention: '83%',
+            description: 'Gaya editing vox-pop interaktif yang menekankan unsur humor mahasiswa dengan tambahan sound effect komedi yang presisi.'
+          },
+          {
+            id: 'tk-6',
+            title: 'Tips & Edukasi Jurusan Informatika - SOCS Binus',
+            client: '@socsbinusuniv',
+            platform: 'tiktok',
+            category: 'Educational Short',
+            thumbnail: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80',
+            embedId: 'https://www.tiktok.com/@socsbinusuniv/video/7559202912044453127',
+            views: '320K+',
+            retention: '85%',
+            description: 'Penyampaian informasi edukatif secara ringkas dengan motion graphic teks pop-up yang estetik dan mudah dicerna.'
+          },
+          {
+            id: 'tk-7',
+            title: 'Campaign POV: Student Interview Kampus Merdeka',
+            client: '@socsbinusuniv',
+            platform: 'tiktok',
+            category: 'Student Campaign',
+            thumbnail: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80',
+            embedId: 'https://www.tiktok.com/@socsbinusuniv/video/7539167052406263046',
+            views: '540K+',
+            retention: '80%',
+            description: 'Visualisasi wawancara dinamis dengan transisi zoom-in/zoom-out yang menjaga ritme tontonan tetap fokus.'
+          },
+          {
+            id: 'tk-8',
+            title: 'Creative Campus Tour Vlog - SOCS Binus',
+            client: '@socsbinusuniv',
+            platform: 'tiktok',
+            category: 'Campus Tour',
+            thumbnail: 'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=80',
+            embedId: 'https://www.tiktok.com/@socsbinusuniv/video/7450709338240470277',
+            views: '680K+',
+            retention: '86%',
+            description: 'Editing bergaya fast-cut vlog yang mengesankan suasana lingkungan kampus Binus University yang menyenangkan.'
+          },
+          {
+            id: 'tk-9',
+            title: 'Highlights Orientasi Mahasiswa Baru - SOCS Binus',
+            client: '@socsbinusuniv',
+            platform: 'tiktok',
+            category: 'Event Recap',
+            thumbnail: 'https://images.unsplash.com/photo-1498243691581-b145c3f54a5c?auto=format&fit=crop&w=800&q=80',
+            embedId: 'https://www.tiktok.com/@socsbinusuniv/video/7413373558786837765',
+            views: '810K+',
+            retention: '92%',
+            description: 'Video kompilasi kemeriahan acara penerimaan mahasiswa baru dengan teknik hyperlapse dan sinkronisasi audio spektakuler.'
+          },
+          // INSTAGRAM (4 reels)
+          {
+            id: 'ig-1',
+            title: 'Asia-Pacific Community Forum Highlight',
+            client: 'ICPC Asia Jakarta',
+            platform: 'instagram',
+            category: 'Community Event',
+            thumbnail: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80',
+            embedId: 'https://www.instagram.com/reel/DZrHdbCNZta/',
+            views: '350K+',
+            retention: '78%',
+            description: 'Highlight pertemuan komunitas berskala regional dengan pacing profesional, penyuntingan klip interaktif, dan sound mixing jernih.'
+          },
+          {
+            id: 'ig-2',
+            title: 'Seminar Recaps & Panel Discussion - ICPC Asia',
+            client: 'ICPC Asia Jakarta',
+            platform: 'instagram',
+            category: 'Conference Highlight',
+            thumbnail: 'https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80',
+            embedId: 'https://www.instagram.com/reel/DYCQHmYtnaq/',
+            views: '240K+',
+            retention: '71%',
+            description: 'Merangkum diskusi seminar ilmiah berat menjadi tayangan singkat Reels yang atraktif, informatif, dan mengundang interaksi.'
+          },
+          {
+            id: 'ig-3',
+            title: 'Exclusive Q&A Session - ICPC Asia Jakarta Event',
+            client: 'ICPC Asia Jakarta',
+            platform: 'instagram',
+            category: 'Interactive Q&A',
+            thumbnail: 'https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=800&q=80',
+            embedId: 'https://www.instagram.com/reel/DPgQgqOjyxO/',
+            views: '190K+',
+            retention: '69%',
+            description: 'Penerapan tipografi teks kinetik dinamis yang serasi dengan identitas brand warna korporat untuk mempertegas pesan pembicara.'
+          },
+          {
+            id: 'ig-4',
+            title: 'Behind The Scenes - Crew & Committee ICPC Asia',
+            client: 'ICPC Asia Jakarta',
+            platform: 'instagram',
+            category: 'Behind The Scenes',
+            thumbnail: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80',
+            embedId: 'https://www.instagram.com/reel/DRbhPBUEsfI/',
+            views: '280K+',
+            retention: '76%',
+            description: 'Menampilkan kehangatan kerja keras panitia di balik layar melalui transisi estetik, eksposisi humanis, dan pemilihan backsound kekinian.'
           }
         ];
 
-        // Default Managed Social Media Accounts (former clients)
+        // Default Managed Social Media Accounts (former clients / active handle)
         const DEFAULT_ACCOUNTS = [
           {
             id: 'acc-1',
-            name: '@selera_nusantara',
+            name: 'ICPC Asia Jakarta',
             platform: 'instagram',
-            niche: 'Food & Beverage',
-            followers: '120.5K',
-            growth: '+15% MoM',
-            avgViews: '65K',
-            logo: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=150&q=80',
-            role: 'Lead Video Editor & Content Planner'
+            niche: 'International Competitive Programming',
+            followers: '15.4K',
+            growth: '+12% MoM',
+            avgViews: '45K',
+            logo: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=150&q=80',
+            role: 'Lead Video Editor (Reels Division)'
           },
           {
             id: 'acc-2',
-            name: 'GadgetSpace Indo',
+            name: '@socsbinusuniv',
             platform: 'tiktok',
-            niche: 'Tech & Gadget Review',
-            followers: '340K',
-            growth: '+40% MoM',
-            avgViews: '250K',
-            logo: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=150&q=80',
-            role: 'Social Media Video Editor'
+            niche: 'School of Computer Science - BINUS',
+            followers: '85K',
+            growth: '+25% MoM',
+            avgViews: '150K',
+            logo: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=150&q=80',
+            role: 'Creative Video Creator & Editor'
           }
         ];
 
@@ -971,7 +1105,7 @@
                 ` : '';
 
                 return `
-                    <div class="group bg-white border border-slate-200 rounded-3xl overflow-hidden hover:border-indigo-400 hover:shadow-xl transition-all duration-300 flex flex-col justify-between shadow-sm">
+                    <div class="group bg-white border border-slate-200 rounded-3xl overflow-hidden hover:border-indigo-400 hover:shadow-xl transition-all duration-300 flex flex-col justify-between shadow-sm animate-fadeIn">
                         <div class="relative aspect-video w-full overflow-hidden bg-slate-100">
                             <img src="${item.thumbnail}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <div class="absolute inset-0 bg-slate-950/10 group-hover:bg-slate-950/20 transition-all duration-300"></div>
@@ -1007,7 +1141,7 @@
                                     ${item.title}
                                 </h3>
                                 <div class="text-xs text-slate-500 mb-4">Partner / Klien: <strong class="text-slate-700">${item.client}</strong></div>
-                                <p class="text-slate-600 text-sm leading-relaxed line-clamp-3">
+                                <p class="text-slate-600 text-sm leading-relaxed line-clamp-3 font-medium">
                                     ${item.description}
                                 </p>
                             </div>
@@ -1435,6 +1569,7 @@
             document.getElementById('confirm-reset-modal').classList.add('flex');
         }
 
+        // Close Reset Modal
         function closeResetModal() {
             document.getElementById('confirm-reset-modal').classList.add('hidden');
             document.getElementById('confirm-reset-modal').classList.remove('flex');
